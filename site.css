@@ -1,0 +1,175 @@
+/* Estilo do site da Vaelrift Studio. Por enquanto segue o Hushblade: as cores da Paleta do jogo,
+   a fonte Pixelify Sans nos títulos e as caixas e botões com os cantos em pixel. */
+@font-face {
+	font-family: "Pixelify Sans";
+	src: url("fontes/PixelifySans.ttf") format("truetype");
+	font-display: swap;
+}
+
+:root {
+	color-scheme: dark;
+	--fundo: #100e13;
+	--fundo-2: #16131a;
+	--caixa: #141117;
+	--caixa-2: #1d1a22;
+	--borda: #54454d;
+	--borda-fraca: #2e2934;
+	--texto: #ebe6e6;
+	--apagado: #a89ea8;
+	--fraco: #7a707f;
+	--osso: #e3d3b8;
+	--sangue: #a3262f;
+	--sangue-claro: #c8424a;
+	--sangue-escuro: #6b1820;
+	--dica: #dcc07a;
+	--pixel: "Pixelify Sans", system-ui, sans-serif;
+	--largura: 1080px;
+}
+
+/* A ligadura "fi" da Pixelify Sans sai como "fl"; sem ligaduras, as letras ficam separadas. */
+* { box-sizing: border-box; font-variant-ligatures: none; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--sangue-claro); }
+a:hover { color: var(--osso); }
+h1, h2, h3 { font-family: var(--pixel); font-weight: 600; color: var(--osso); line-height: 1.15; margin: 0; }
+p { margin: 0 0 1em; }
+.envolve { max-width: var(--largura); margin: 0 auto; padding: 0 16px; }
+.pixelada { image-rendering: pixelated; }
+
+/* Caixa com borda de 2 px e cantos recortados, como as do jogo. */
+.caixa {
+	background: var(--caixa);
+	box-shadow: 0 -2px 0 0 var(--borda), 0 2px 0 0 var(--borda), -2px 0 0 0 var(--borda), 2px 0 0 0 var(--borda);
+	margin: 2px;
+}
+
+/* Botões do jogo: a borda de baixo mais escura, que afunda quando aperta. */
+.botao {
+	display: inline-flex; align-items: center; gap: 8px;
+	font-family: var(--pixel); font-size: 1.05rem; line-height: 1; text-decoration: none;
+	color: #f6ece6; background: var(--sangue);
+	padding: 12px 20px 14px; margin: 2px; border: 0; cursor: pointer;
+	box-shadow: inset 0 -4px 0 0 var(--sangue-escuro), 0 -2px 0 0 #2a0b0f, 0 2px 0 0 #2a0b0f, -2px 0 0 0 #2a0b0f, 2px 0 0 0 #2a0b0f;
+	transition: background 0.12s;
+}
+.botao:hover { background: #b52c36; color: #fff; }
+.botao:active { transform: translateY(2px); box-shadow: inset 0 -2px 0 0 var(--sangue-escuro), 0 -2px 0 0 #2a0b0f, 0 2px 0 0 #2a0b0f, -2px 0 0 0 #2a0b0f, 2px 0 0 0 #2a0b0f; }
+.botao.secundario { background: #29252b; color: var(--texto); box-shadow: inset 0 -4px 0 0 #18151a, 0 -2px 0 0 #0b0a0d, 0 2px 0 0 #0b0a0d, -2px 0 0 0 #0b0a0d, 2px 0 0 0 #0b0a0d; }
+.botao.secundario:hover { background: #343037; }
+.botao.desligado { background: #241f26; color: var(--fraco); cursor: default; box-shadow: inset 0 -4px 0 0 #17141a, 0 -2px 0 0 #0b0a0d, 0 2px 0 0 #0b0a0d, -2px 0 0 0 #0b0a0d, 2px 0 0 0 #0b0a0d; }
+.botao.desligado:active { transform: none; }
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Topo fixo. */
+.topo { position: sticky; top: 0; z-index: 10; background: rgba(16, 14, 19, 0.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--borda-fraca); }
+.topo .envolve { display: flex; align-items: center; gap: 16px 24px; min-height: 64px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+.marca { display: inline-flex; align-items: center; gap: 10px; font-family: var(--pixel); font-size: 1.15rem; letter-spacing: 0.14em; color: var(--osso); text-decoration: none; white-space: nowrap; }
+.marca::before { content: ""; width: 10px; height: 10px; background: var(--sangue); box-shadow: 4px 4px 0 0 var(--sangue-escuro); }
+.marca:hover { color: #fff; }
+.menu { display: flex; gap: 4px 20px; flex-wrap: wrap; margin-left: auto; }
+.menu a { color: var(--apagado); text-decoration: none; font-size: 0.95rem; }
+.menu a:hover { color: var(--osso); }
+.escolha-idioma { position: relative; }
+.escolha-idioma select {
+	appearance: none; -webkit-appearance: none;
+	font: inherit; font-size: 0.9rem; color: var(--texto); background: var(--caixa-2);
+	border: 0; padding: 6px 30px 6px 10px; cursor: pointer; margin: 2px;
+	box-shadow: 0 -2px 0 0 var(--borda), 0 2px 0 0 var(--borda), -2px 0 0 0 var(--borda), 2px 0 0 0 var(--borda);
+}
+.escolha-idioma::after { content: ""; position: absolute; right: 12px; top: 50%; margin-top: -2px; border: 5px solid transparent; border-top-color: var(--apagado); pointer-events: none; }
+
+/* Os anéis vermelhos da arte do Hushblade, atrás do topo das páginas. */
+.aneis {
+	background:
+		radial-gradient(circle at var(--x, 78%) 50%, #4a1820 0 70px, #3a141b 70px 125px, #2c1117 125px 180px, #210e13 180px 235px, transparent 235px),
+		linear-gradient(180deg, var(--fundo-2), var(--fundo));
+}
+
+/* Página do estúdio. */
+.abertura { padding: 88px 0 96px; }
+.selo-texto { font-family: var(--pixel); font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dica); margin-bottom: 18px; }
+.abertura h1 { font-size: clamp(2.3rem, 7vw, 4rem); max-width: 720px; }
+.risco { width: 120px; height: 4px; background: var(--sangue); box-shadow: 120px 0 0 -1px #5a1a20; margin: 28px 0; border: 0; }
+.abertura .sub { font-size: 1.15rem; color: var(--apagado); max-width: 600px; margin-bottom: 32px; }
+
+.secao { padding: 72px 0; }
+.secao + .secao { border-top: 1px solid var(--borda-fraca); }
+.secao > .envolve > h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin-bottom: 28px; }
+.titulo-secao { display: flex; align-items: center; gap: 14px; }
+.titulo-secao::before { content: ""; width: 8px; height: 8px; background: var(--sangue); flex: none; }
+
+.cartao-jogo { display: grid; grid-template-columns: 1fr; }
+.cartao-jogo .arte { border-bottom: 2px solid var(--borda); }
+.cartao-jogo .corpo { padding: 24px; }
+.cartao-jogo h3 { font-size: 1.8rem; margin-bottom: 8px; }
+.etiqueta { display: inline-block; font-size: 0.85rem; color: var(--apagado); background: var(--caixa-2); padding: 2px 10px; margin: 0 0 16px; }
+.cartao-jogo .curta { color: var(--osso); font-weight: 600; }
+.cartao-jogo .resumo { color: var(--apagado); }
+
+.sobre { display: grid; gap: 32px; }
+.sobre p { color: var(--apagado); font-size: 1.08rem; max-width: 640px; }
+.contato .caixa { padding: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.contato p { margin: 0; color: var(--apagado); }
+.contato .email { font-family: var(--pixel); font-size: clamp(1.1rem, 3.5vw, 1.4rem); color: var(--osso); text-decoration: none; }
+.contato .email:hover { color: var(--sangue-claro); }
+
+/* Página do Hushblade. */
+.jogo-abertura { padding: 64px 0 72px; --x: 22%; }
+.jogo-abertura .envolve { display: grid; gap: 40px; align-items: center; }
+.jogo-nome { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+.jogo-nome img { width: 88px; height: 88px; flex: none; }
+.jogo-nome h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); letter-spacing: 0.06em; }
+.jogo-nome .genero { color: var(--dica); font-family: var(--pixel); font-size: 1rem; margin-top: 4px; }
+.jogo-abertura .intro { color: var(--apagado); font-size: 1.08rem; margin-bottom: 28px; max-width: 560px; }
+.jogo-abertura .arte { padding: 0; }
+
+.pilares { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.pilar { padding: 22px; }
+.pilar img { width: 56px; height: 56px; margin-bottom: 14px; }
+.pilar h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.pilar p { color: var(--apagado); font-size: 0.98rem; margin: 0; }
+
+.galeria-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.galeria-topo h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); }
+.setas { display: flex; gap: 10px; }
+.setas .botao { padding: 10px 14px 12px; }
+.faixa { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 16px; scrollbar-color: var(--borda) transparent; }
+.faixa img { width: min(720px, 86vw); flex: none; scroll-snap-align: start; box-shadow: 0 -2px 0 0 var(--borda), 0 2px 0 0 var(--borda), -2px 0 0 0 var(--borda), 2px 0 0 0 var(--borda); margin: 2px; }
+
+.lista { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 20px; }
+.lista li { display: flex; gap: 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--borda-fraca); }
+.lista li::before { content: ""; width: 8px; height: 8px; background: var(--sangue); flex: none; transform: translateY(-2px); }
+
+.privacidade .caixa { padding: 24px 28px; }
+.privacidade p { margin: 0; color: var(--apagado); max-width: 760px; }
+
+/* Rodapé. */
+.rodape { border-top: 1px solid var(--borda-fraca); padding: 28px 0 40px; color: var(--fraco); font-size: 0.9rem; }
+.rodape .envolve { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.rodape a { color: var(--apagado); }
+.rodape .marca { font-size: 0.95rem; margin-right: auto; }
+
+@media (min-width: 820px) {
+	.cartao-jogo { grid-template-columns: 1.25fr 1fr; align-items: stretch; }
+	.cartao-jogo .arte { border-bottom: 0; border-right: 2px solid var(--borda); display: flex; align-items: center; background: #1a1219; }
+	.cartao-jogo .corpo { padding: 32px; display: flex; flex-direction: column; justify-content: center; }
+	.sobre { grid-template-columns: 1fr 1.4fr; }
+	.jogo-abertura .envolve { grid-template-columns: 1fr 1.1fr; }
+}
+
+@media (max-width: 560px) {
+	body { font-size: 16px; }
+	.topo .envolve { gap: 6px 12px; }
+	.marca { font-size: 1rem; letter-spacing: 0.1em; }
+	.menu { order: 3; width: 100%; margin-left: 0; gap: 4px 16px; }
+	.escolha-idioma { margin-left: auto; }
+	.abertura { padding: 56px 0 64px; }
+	.secao { padding: 56px 0; }
+	.galeria-topo .setas { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+}

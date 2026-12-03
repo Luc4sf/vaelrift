@@ -1,44 +1,96 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-titulo="estudio_titulo">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vaelrift Studio</title>
-<meta name="description" content="Vaelrift Studio: jogos independentes em pixel art. Independent pixel art games.">
+<title>Vaelrift Studio · Estúdio independente de jogos</title>
+<meta name="description" content="A Vaelrift Studio é um estúdio independente de jogos em pixel art para celular." data-t-meta="estudio_desc">
+<meta name="theme-color" content="#100e13">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vaelrift Studio">
+<meta property="og:title" content="Vaelrift Studio">
+<meta property="og:description" content="Estúdio independente de jogos em pixel art. Independent pixel art game studio.">
+<meta property="og:url" content="https://luc4sf.github.io/vaelrift/">
+<meta property="og:image" content="https://luc4sf.github.io/vaelrift/hushblade/destaque/en.png">
 <link rel="icon" href="hushblade/icone.png">
-<style>
-	:root { color-scheme: dark; }
-	body { margin: 0; background: #141218; color: #ebe6e6; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-	main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
-	.aviso { display: inline-block; border: 1px solid #a3262f; color: #e0727a; padding: 2px 10px; font-size: 0.85rem; margin-bottom: 24px; }
-	h1 { color: #e3d3b8; font-size: 2rem; letter-spacing: 0.08em; margin: 0; }
-	h2 { color: #e3d3b8; font-size: 1.3rem; margin: 0 0 8px; }
-	.sub { color: #a89ea8; margin: 4px 0 0; }
-	hr { border: 0; border-top: 2px solid #a3262f; width: 120px; margin: 20px 0 32px; }
-	.jogo { display: grid; gap: 16px; background: #1d1a22; border: 1px solid #2e2934; padding: 16px; }
-	.jogo img.destaque { width: 100%; height: auto; image-rendering: pixelated; display: block; }
-	.links a { color: #e0727a; margin-right: 16px; }
-	footer { color: #6f6675; font-size: 0.85rem; margin-top: 48px; }
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-	<span class="aviso">Site em desenvolvimento · Website under construction</span>
-	<h1>VAELRIFT STUDIO</h1>
-	<p class="sub">Jogos independentes em pixel art · Independent pixel art games</p>
-	<hr>
+<header class="topo">
+	<div class="envolve">
+		<a class="marca" href="./">VAELRIFT STUDIO</a>
+		<nav class="menu">
+			<a href="#jogos" data-t="nav_jogos">Jogos</a>
+			<a href="#sobre" data-t="nav_sobre">Sobre</a>
+			<a href="#contato" data-t="nav_contato">Contato</a>
+		</nav>
+		<label class="escolha-idioma"><select id="idioma" aria-label="Idioma / Language" data-t-rotulo="idioma"></select></label>
+	</div>
+</header>
 
-	<section class="jogo">
-		<img class="destaque" src="hushblade/destaque.png" alt="Hushblade" width="1024" height="500">
-		<div>
-			<h2>Hushblade</h2>
-			<p>Assassino furtivo em pixel art para Android: elimine ou sequestre o alvo sem ser visto. Em breve na Google Play.</p>
-			<p lang="en">A pixel art stealth assassin game for Android: eliminate or kidnap the target without being seen. Coming soon to Google Play.</p>
-			<p class="links"><a href="hushblade/privacidade.html">Política de privacidade · Privacy policy</a></p>
+<main>
+	<section class="abertura aneis">
+		<div class="envolve">
+			<p class="selo-texto" data-t="kicker">Estúdio independente de jogos</p>
+			<h1 data-t="h1">Jogos independentes em pixel art.</h1>
+			<hr class="risco">
+			<p class="sub" data-t="sub">A Vaelrift Studio cria jogos para celular, em pixel art e com controles pensados para o toque. O primeiro é o Hushblade.</p>
+			<div class="botoes">
+				<a class="botao" href="hushblade/" data-t="cta_hb">Conhecer o Hushblade</a>
+				<a class="botao secundario" href="#contato" data-t="cta_contato">Fale conosco</a>
+			</div>
 		</div>
 	</section>
 
-	<footer>© 2026 Vaelrift Studio</footer>
+	<section class="secao" id="jogos">
+		<div class="envolve">
+			<h2 class="titulo-secao" data-t="jogos_titulo">Jogos</h2>
+			<article class="cartao-jogo caixa">
+				<a class="arte" href="hushblade/"><img class="pixelada" src="hushblade/destaque/pt.png" data-src="hushblade/destaque/{idioma}.png" alt="Hushblade" width="1024" height="500"></a>
+				<div class="corpo">
+					<h3>Hushblade</h3>
+					<div><span class="etiqueta" data-t="hb_selo">Android · em breve na Google Play</span></div>
+					<p class="curta" data-t="hb_curta">Jogo de furtividade em pixel art: elimine ou sequestre o alvo.</p>
+					<p class="resumo" data-t="hb_resumo">Entre num lugar vigiado, encontre o alvo e escolha como terminar: eliminar e fugir, ou sequestrar e levar até o resgate. Os guardas veem, ouvem e avisam uns aos outros.</p>
+					<div class="botoes">
+						<a class="botao" href="hushblade/" data-t="ver_jogo">Ver o jogo</a>
+						<span class="botao desligado" aria-disabled="true" data-t="play_breve">Google Play · em breve</span>
+					</div>
+				</div>
+			</article>
+		</div>
+	</section>
+
+	<section class="secao" id="sobre">
+		<div class="envolve sobre">
+			<h2 class="titulo-secao" data-t="sobre_titulo">Sobre o estúdio</h2>
+			<div>
+				<p data-t="sobre_p1">A Vaelrift Studio é um estúdio independente de jogos. Fazemos jogos para celular em pixel art, com espaço para cada jogador escolher o próprio caminho.</p>
+				<p data-t="sobre_p2">O Hushblade é o nosso primeiro jogo. Outros projetos estão a caminho.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="secao contato" id="contato">
+		<div class="envolve">
+			<h2 class="titulo-secao" data-t="contato_titulo">Contato</h2>
+			<div class="caixa">
+				<p data-t="contato_p">Dúvidas, suporte, imprensa ou parcerias: escreva para</p>
+				<a class="email" href="mailto:vaelriftstudio@hotmail.com">vaelriftstudio@hotmail.com</a>
+			</div>
+		</div>
+	</section>
 </main>
+
+<footer class="rodape">
+	<div class="envolve">
+		<a class="marca" href="./">VAELRIFT STUDIO</a>
+		<span>© 2026 Vaelrift Studio</span>
+		<a href="hushblade/privacidade.html#pt" data-priv="hushblade/privacidade.html" data-t="rodape_priv">Política de privacidade do Hushblade</a>
+	</div>
+</footer>
+
+<script src="textos.js"></script>
+<script src="idioma.js"></script>
 </body>
 </html>

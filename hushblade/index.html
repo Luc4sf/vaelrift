@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR" data-titulo="hb_titulo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hushblade · Vaelrift Studio</title>
+<meta name="description" content="Jogo de furtividade em pixel art: elimine ou sequestre o alvo." data-t-meta="hb_curta">
+<meta name="theme-color" content="#100e13">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vaelrift Studio">
+<meta property="og:title" content="Hushblade">
+<meta property="og:description" content="Pixel art stealth game for Android: eliminate or kidnap the target.">
+<meta property="og:url" content="https://luc4sf.github.io/vaelrift/hushblade/">
+<meta property="og:image" content="https://luc4sf.github.io/vaelrift/hushblade/destaque/en.png">
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="topo">
+	<div class="envolve">
+		<a class="marca" href="../">VAELRIFT STUDIO</a>
+		<nav class="menu">
+			<a href="#jogo" data-t="nav_jogo">O jogo</a>
+			<a href="#imagens" data-t="nav_imagens">Imagens</a>
+			<a href="#privacidade" data-t="nav_priv">Privacidade</a>
+		</nav>
+		<label class="escolha-idioma"><select id="idioma" aria-label="Idioma / Language" data-t-rotulo="idioma"></select></label>
+	</div>
+</header>
+
+<main>
+	<section class="jogo-abertura aneis">
+		<div class="envolve">
+			<div>
+				<div class="jogo-nome">
+					<img class="pixelada" src="icone.png" alt="" width="88" height="88">
+					<div>
+						<h1>HUSHBLADE</h1>
+						<div class="genero" data-t="hb_genero">Furtividade em pixel art</div>
+					</div>
+				</div>
+				<p class="intro" data-t="hb_intro">Hushblade é um jogo de furtividade com visão de cima, em pixel art. Em cada missão, você entra num lugar vigiado, encontra o alvo e escolhe como terminar: eliminar e fugir pela saída, ou sequestrar e levar até o resgate.</p>
+				<div class="botoes">
+					<span class="botao desligado" aria-disabled="true" data-t="play_breve">Google Play · em breve</span>
+					<a class="botao secundario" href="#imagens" data-t="ver_imagens">Ver imagens</a>
+				</div>
+			</div>
+			<div class="arte caixa"><img class="pixelada" src="destaque/pt.png" data-src="destaque/{idioma}.png" alt="Hushblade" width="1024" height="500"></div>
+		</div>
+	</section>
+
+	<section class="secao" id="jogo">
+		<div class="envolve">
+			<h2 class="titulo-secao" data-t="pilares_titulo">Como se joga</h2>
+			<div class="pilares">
+				<article class="pilar caixa">
+					<img class="pixelada" src="icones/ninguem_viu.png" alt="" width="56" height="56">
+					<h3 data-t="p1_t">Sem ser visto</h3>
+					<p data-t="p1">Os guardas têm campo de visão, ouvem passos e avisam os outros quando veem algo estranho. Dá para passar sem ser visto, desacordar quem estiver no caminho ou partir para o confronto.</p>
+				</article>
+				<article class="pilar caixa">
+					<img class="pixelada" src="icones/conhece_cada_canto.png" alt="" width="56" height="56">
+					<h3 data-t="p2_t">Vários caminhos</h3>
+					<p data-t="p2">Cada fase tem vários caminhos: portas para arrombar, cartões de acesso, dutos de ventilação, câmeras, painéis de alarme, luzes para apagar e até jeitos de fazer a morte do alvo parecer acidente.</p>
+				</article>
+				<article class="pilar caixa">
+					<img class="pixelada" src="icones/final_procurado.png" alt="" width="56" height="56">
+					<h3 data-t="p3_t">Consequências</h3>
+					<p data-t="p3">O que acontece numa missão afeta as próximas. Ser visto deixa os guardas mais atentos depois, e muitas mortes trazem mais segurança.</p>
+				</article>
+				<article class="pilar caixa">
+					<img class="pixelada" src="icones/primeira_compra.png" alt="" width="56" height="56">
+					<h3 data-t="p4_t">Esconderijo</h3>
+					<p data-t="p4">Entre as missões, o esconderijo tem armas para comprar ou alugar, upgrades e habilidades.</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="secao" id="imagens">
+		<div class="envolve">
+			<div class="galeria-topo">
+				<h2 class="titulo-secao" data-t="imagens_titulo">Imagens</h2>
+				<div class="setas">
+					<button class="botao secundario" type="button" data-galeria="faixa" data-sentido="-1" aria-label="Anterior" data-t-rotulo="anterior">&#9664;</button>
+					<button class="botao secundario" type="button" data-galeria="faixa" data-sentido="1" aria-label="Próxima" data-t-rotulo="proxima">&#9654;</button>
+				</div>
+			</div>
+			<div class="faixa" id="faixa">
+				<img src="capturas/pt/1_galpao.png" data-src="capturas/{idioma}/1_galpao.png" alt="Missão no galpão" data-t-alt="alt1" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/2_navio.png" data-src="capturas/{idioma}/2_navio.png" alt="Missão no navio" data-t-alt="alt2" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/3_museu.png" data-src="capturas/{idioma}/3_museu.png" alt="Missão no museu" data-t-alt="alt3" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/4_torre.png" data-src="capturas/{idioma}/4_torre.png" alt="Missão na torre corporativa" data-t-alt="alt4" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/5_missao.png" data-src="capturas/{idioma}/5_missao.png" alt="A missão: o alvo e os dois jeitos de terminar" data-t-alt="alt5" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/6_fases.png" data-src="capturas/{idioma}/6_fases.png" alt="Escolha das fases" data-t-alt="alt6" width="1920" height="1080" loading="lazy">
+				<img src="capturas/pt/7_esconderijo.png" data-src="capturas/{idioma}/7_esconderijo.png" alt="O esconderijo" data-t-alt="alt7" width="1920" height="1080" loading="lazy">
+			</div>
+		</div>
+	</section>
+
+	<section class="secao">
+		<div class="envolve">
+			<h2 class="titulo-secao" data-t="lista_titulo">O que tem</h2>
+			<ul class="lista">
+				<li data-t="f1">Tutorial e campanha de cinco missões</li>
+				<li data-t="f2">Modo livre com contratos</li>
+				<li data-t="f3">Três níveis de dificuldade</li>
+				<li data-t="f4">Três jogos salvos</li>
+				<li data-t="f5">12 conquistas, também no Google Play Games</li>
+				<li data-t="f6">Sem anúncios e sem compras</li>
+				<li data-t="f7">Em português, inglês, espanhol, francês, alemão e italiano</li>
+				<li data-t="f8">Funciona sem internet</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="secao privacidade" id="privacidade">
+		<div class="envolve">
+			<h2 class="titulo-secao" data-t="priv_titulo">Privacidade</h2>
+			<div class="caixa">
+				<p data-t-html="priv_p">O Hushblade não tem cadastro, e o progresso fica no aparelho. Entrar no Google Play Games é opcional e serve só para levar as conquistas para a sua conta. Os detalhes estão na <a href="privacidade.html#pt">política de privacidade</a>.</p>
+			</div>
+		</div>
+	</section>
+</main>
+
+<footer class="rodape">
+	<div class="envolve">
+		<a class="marca" href="../">VAELRIFT STUDIO</a>
+		<span>© 2026 Vaelrift Studio</span>
+		<a href="mailto:vaelriftstudio@hotmail.com">vaelriftstudio@hotmail.com</a>
+		<a href="privacidade.html#pt" data-priv="privacidade.html" data-t="rodape_priv">Política de privacidade do Hushblade</a>
+	</div>
+</footer>
+
+<script src="../textos.js"></script>
+<script src="../idioma.js"></script>
+</body>
+</html>
